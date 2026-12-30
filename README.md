@@ -1,18 +1,22 @@
 # Alexander Dolgosheev
 
-**Senior Full Stack Engineer · Solution Architect · DevOps**
+**Senior Full Stack Engineer · Solution Architect · DevOps · Network Engineer (CCNA)**
 
-Проектирую продукты целиком и довожу их до продакшена: архитектура, бэкенд, веб и мобильные клиенты, инфраструктура и выкатка
+Проектирую продукты целиком и довожу их до продакшена: архитектура, бэкенд, веб и мобильные клиенты, данные, сети, инфраструктура и выкатка
 
-<img src="https://skillicons.dev/icons?i=cs,dotnet,ts,react,swift,go,postgres,rabbitmq,docker,kubernetes,githubactions,grafana" alt="C#, .NET, TypeScript, React, Swift, Go, PostgreSQL, RabbitMQ, Docker, Kubernetes, GitHub Actions, Grafana">
+<img src="https://skillicons.dev/icons?i=cs,dotnet,nodejs,c,go,ts,react,swift,androidstudio&perline=9" alt="C#, .NET, Node.js, C, Go, TypeScript, React, Swift, Android">
+
+<img src="https://skillicons.dev/icons?i=postgres,mongodb,redis,rabbitmq,docker,kubernetes,githubactions,grafana,linux&perline=9" alt="PostgreSQL, MongoDB, Redis, RabbitMQ, Docker, Kubernetes, GitHub Actions, Grafana, Linux">
 
 ## Чем занимаюсь
 
 | | |
 |---|---|
 | **Архитектура** | Проектирование систем от схемы данных до границ сервисов, выбор стека, миграции без остановки продукта |
-| **Бэкенд** | C# и .NET, gRPC, RabbitMQ, PostgreSQL |
-| **Клиенты** | TypeScript и React, нативные приложения на Swift для iOS и macOS |
+| **Бэкенд** | C# и .NET, Node.js, чистый C, gRPC, RabbitMQ |
+| **Данные** | PostgreSQL, ClickHouse, MongoDB, Redis |
+| **Клиенты** | TypeScript и React, нативные приложения для iOS и macOS на Swift, приложения для Android |
+| **Сети** | Сетевой инженер с сертификатом Cisco CCNA: проектирование и эксплуатация сетей |
 | **Инфраструктура** | Kubernetes, Helm, CI/CD на собственных раннерах, единый вход через Keycloak, наблюдаемость на Grafana |
 
 ## Проекты
