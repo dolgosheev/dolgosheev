@@ -6,11 +6,13 @@
 
 **Русский** · [English](https://github.com/dolgosheev/dolgosheev/blob/master/README.en.md)
 
-Проектирую продукты целиком и довожу их до продакшена: архитектура, бэкенд, веб и мобильные клиенты, данные, ИИ, сети, инфраструктура и выкатка
+В разработке с 2006 года. Проектирую продукты целиком и довожу их до продакшена: архитектура, бэкенд, веб и мобильные клиенты, данные, ИИ, сети, инфраструктура и выкатка
 
 <img src="https://skillicons.dev/icons?i=cs,dotnet,nodejs,c,go,ts,react,swift,androidstudio&perline=9" alt="C#, .NET, Node.js, C, Go, TypeScript, React, Swift, Android">
 
 <img src="https://skillicons.dev/icons?i=postgres,mongodb,redis,rabbitmq,docker,kubernetes,githubactions,grafana,linux&perline=9" alt="PostgreSQL, MongoDB, Redis, RabbitMQ, Docker, Kubernetes, GitHub Actions, Grafana, Linux">
+
+<img src="card-ru.svg" width="840" alt="В разработке с 2006 года, статистика GitHub">
 
 ## Чем занимаюсь
 

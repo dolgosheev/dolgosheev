@@ -6,11 +6,13 @@
 
 [Русский](https://github.com/dolgosheev) · **English**
 
-I design products end to end and take them to production: architecture, backend, web and mobile clients, data, AI, networking, infrastructure and delivery
+In software development since 2006. I design products end to end and take them to production: architecture, backend, web and mobile clients, data, AI, networking, infrastructure and delivery
 
 <img src="https://skillicons.dev/icons?i=cs,dotnet,nodejs,c,go,ts,react,swift,androidstudio&perline=9" alt="C#, .NET, Node.js, C, Go, TypeScript, React, Swift, Android">
 
 <img src="https://skillicons.dev/icons?i=postgres,mongodb,redis,rabbitmq,docker,kubernetes,githubactions,grafana,linux&perline=9" alt="PostgreSQL, MongoDB, Redis, RabbitMQ, Docker, Kubernetes, GitHub Actions, Grafana, Linux">
+
+<img src="https://raw.githubusercontent.com/dolgosheev/dolgosheev/master/card-en.svg" width="840" alt="In software development since 2006, GitHub statistics">
 
 ## What I do
 

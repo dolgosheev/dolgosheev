@@ -1,0 +1,26 @@
+name: Карточка статистики
+
+on:
+  schedule:
+    - cron: "17 3 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  card:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Пересчитать карточку
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: python3 card.py
+      - name: Сохранить, если цифры изменились
+        run: |
+          if git diff --quiet -- card-ru.svg card-en.svg; then echo "без изменений"; exit 0; fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "Карточка статистики: свежие цифры" -- card-ru.svg card-en.svg
+          git push
