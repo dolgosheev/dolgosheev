@@ -65,7 +65,7 @@ def card(d, text):
 TEXT = {
     "ru": {"title": "Статистика", "since": "с %d" % SINCE, "since_label": "в разработке", "year_label": "действий на GitHub за год",
            "total_label": "всего с %d года"},
-    "en": {"title": "Statistics", "since": "since %d" % SINCE, "since_label": "in software development", "year_label": "GitHub contributions this year",
+    "en": {"title": "Statistics", "since": "since %d" % SINCE, "since_label": "in software development", "year_label": "GitHub contributions in the last year",
            "total_label": "total since %d"},
 }
 
