@@ -2,6 +2,10 @@
 
 **Senior Full Stack Engineer · Solution Architect · DevOps · Network Engineer (CCNA)**
 
+<a href="https://t.me/izumr00t"><img src="https://img.shields.io/badge/Telegram-izumr00t-26A5E4?logo=telegram&logoColor=white" alt="Telegram: izumr00t"></a>
+
+**Русский** · [English](https://github.com/dolgosheev/dolgosheev/blob/master/README.en.md)
+
 Проектирую продукты целиком и довожу их до продакшена: архитектура, бэкенд, веб и мобильные клиенты, данные, ИИ, сети, инфраструктура и выкатка
 
 <img src="https://skillicons.dev/icons?i=cs,dotnet,nodejs,c,go,ts,react,swift,androidstudio&perline=9" alt="C#, .NET, Node.js, C, Go, TypeScript, React, Swift, Android">
@@ -19,6 +23,15 @@
 | **ИИ** | Языковые модели на собственных серверах: развёртывание, настройка и замеры, генерация изображений, поиск по своим данным |
 | **Сети** | Сетевой инженер с сертификатом Cisco CCNA: проектирование и эксплуатация сетей |
 | **Инфраструктура** | Kubernetes, Helm, CI/CD на собственных раннерах, единый вход через Keycloak, наблюдаемость на Grafana |
+
+## Чем могу быть полезен
+
+- Спроектировать продукт с нуля и довести до продакшена
+- Провести аудит архитектуры и инфраструктуры, найти узкие места
+- Перевести продукт на Kubernetes и настроить выкатку без простоя
+- Развернуть языковые модели на собственных серверах
+
+Написать можно в [Telegram](https://t.me/izumr00t)
 
 ## Проекты
 
