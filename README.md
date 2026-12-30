@@ -2,7 +2,7 @@
 
 **Senior Full Stack Engineer · Solution Architect · DevOps · Network Engineer (CCNA)**
 
-<a href="https://t.me/izumr00t"><img src="https://img.shields.io/badge/Telegram-izumr00t-26A5E4?logo=telegram&logoColor=white" alt="Telegram: izumr00t"></a>
+<a href="https://t.me/izumr00t"><img src="https://img.shields.io/badge/Telegram-izumr00t-26A5E4?logo=telegram&logoColor=white" alt="Telegram: izumr00t"></a> <a href="https://www.linkedin.com/in/dolgosheev/"><img src="https://img.shields.io/badge/LinkedIn-dolgosheev-0A66C2" alt="LinkedIn: dolgosheev"></a>
 
 **Русский** · [English](https://github.com/dolgosheev/dolgosheev/blob/master/README.en.md)
 
@@ -31,7 +31,7 @@
 - Перевести продукт на Kubernetes и настроить выкатку без простоя
 - Развернуть языковые модели на собственных серверах
 
-Написать можно в [Telegram](https://t.me/izumr00t)
+Написать можно в [Telegram](https://t.me/izumr00t) или в [LinkedIn](https://www.linkedin.com/in/dolgosheev/)
 
 ## Проекты
 

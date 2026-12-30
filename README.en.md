@@ -2,7 +2,7 @@
 
 **Senior Full Stack Engineer · Solution Architect · DevOps · Network Engineer (CCNA)**
 
-<a href="https://t.me/izumr00t"><img src="https://img.shields.io/badge/Telegram-izumr00t-26A5E4?logo=telegram&logoColor=white" alt="Telegram: izumr00t"></a>
+<a href="https://t.me/izumr00t"><img src="https://img.shields.io/badge/Telegram-izumr00t-26A5E4?logo=telegram&logoColor=white" alt="Telegram: izumr00t"></a> <a href="https://www.linkedin.com/in/dolgosheev/"><img src="https://img.shields.io/badge/LinkedIn-dolgosheev-0A66C2" alt="LinkedIn: dolgosheev"></a>
 
 [Русский](https://github.com/dolgosheev) · **English**
 
@@ -31,7 +31,7 @@ I design products end to end and take them to production: architecture, backend,
 - Move a product to Kubernetes and set up zero-downtime delivery
 - Deploy language models on your own servers
 
-Reach me on [Telegram](https://t.me/izumr00t)
+Reach me on [Telegram](https://t.me/izumr00t) or [LinkedIn](https://www.linkedin.com/in/dolgosheev/)
 
 ## Projects
 
